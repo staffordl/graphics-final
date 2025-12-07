@@ -1,0 +1,14 @@
+{
+  "name": "708112c2687b7fbc",
+  "main": "708112c2687b7fbc@1951.js",
+  "version": "1951.0.0",
+  "homepage": "https://observablehq.com/d/708112c2687b7fbc",
+  "author": {
+    "name": "Introduction to Computer Graphics MSState",
+    "url": "https://observablehq.com/@cse4413msstate"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
